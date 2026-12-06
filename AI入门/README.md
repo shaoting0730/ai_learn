@@ -1,3 +1,5 @@
+# [ AI Agent自学历程中🧗🧗🧗🧗🧗🧗 ]( https://github.com/shaoting0730/ai_learn/tree/main/AI%E5%85%A5%E9%97%A8/AI%20Agent%E5%AD%A6%E4%B9%A0)   <br/>
+
 # 咦!!! 这是啥?学一下..... 那是啥??学一下.....这又是啥??? 学一下.....<br/>这可能就是AI学习吧~~~
 
 [ 国家高等教育智慧教育平台 ]( https://higher.smartedu.cn/ai2026 )  <br/>
@@ -5,7 +7,6 @@
 [ 大模型应用开发学习路径-华为 ]( https://edu.huaweicloud.com/programs/largemodel.html )  <br/>
 [ AI 知识库启航-鱼皮 ]( https://ai.codefather.cn/library/2010974735415316482 )   <br/>
 [ AI Agent 全栈学习课程  ]( https://callous-0923.github.io/agent-study/index.html )   <br/>
-
 
 # 人工智能（Artificial Intelligence, AI）
 ##  [ 机器学习入门 ]( https://github.com/shaoting0730/other-learn/tree/master/AI%E5%85%A5%E9%97%A8/%E5%85%A5%E9%97%A8%E4%B8%AD/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0Machine%20Learning(ML) )    <br/>
